@@ -2,3 +2,7 @@
 
  - *Charles Baudelaire*
 
+ - *Paul Valéry*
+
+
+
